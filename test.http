@@ -1,0 +1,27 @@
+### Получить все задачи (пока пусто)
+GET http://localhost:8000/api/tasks
+
+### Создать новую задачу
+POST http://localhost:8000/api/tasks
+Content-Type: application/json
+
+{
+    "title": "Изучить Laravel",
+    "description": "Посмотреть уроки по созданию API",
+    "status": "in_progress"
+}
+
+### Получить задачу по ID (замените {id} на реальный ID из предыдущего ответа)
+GET http://localhost:8000/api/tasks/{id}
+
+### Обновить задачу по ID
+PUT http://localhost:8000/api/tasks/{id}
+Content-Type: application/json
+
+{
+    "title": "Изучить Laravel и VS Code",
+    "status": "completed"
+}
+
+### Удалить задачу по ID
+DELETE http://localhost:8000/api/tasks/{id}
